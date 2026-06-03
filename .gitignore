@@ -1,0 +1,6 @@
+.env
+credentials.json
+user_map.json
+venv/
+__pycache__/
+*.pyc
