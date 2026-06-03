@@ -270,7 +270,7 @@ async def get_file(message: Message, state: FSMContext, bot: Bot):
     await message.answer(
         "✅ <b>Loyihangiz muvaffaqiyatli qabul qilindi!</b>\n\n"
         "2 ish kuni ichida sizga saralash javoblarini jo'natamiz.\n\n"
-        "Startup Garage jamoasi 🚀"
+        "SG Women jamoasi 🚀"
     )
 
 
